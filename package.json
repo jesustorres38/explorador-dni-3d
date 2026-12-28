@@ -1,0 +1,35 @@
+{
+  "name": "explorador-dni-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.4.6"
+  },
+  "description": "Explorador interactivo en 3D de las partes del DNI español",
+  "author": "Jesús Torres",
+  "license": "MIT",
+  "homepage": "https://partesdeldni.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jesustorres38/explorador-dni-3d.git"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
